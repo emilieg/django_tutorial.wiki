@@ -17,12 +17,14 @@ These are the steps to set up Django to run on an EC2 instance:
 - push up the code 
 - pull down the code on your EC2 instance 
 
-- on command line on your local machine type in the following command: python manage.py runserver
+- on command prompt of your local machine type in the following command: 
+    python manage.py runserver
 - navigate to http://127.0.0.1:8000 in your browser 
   => this will confirm that the app is running in your local environment 
 
 - connect from your local machine to your EC2 instance via Putty (Hostname or IP address:   ec2-user@EC2_IP_address)
-- on the Putty command line enter the following command:  python manage.py runserver 'ec2-XXXIP.us-west-2.compute.amazonaws.com:8000'
+- on the Putty command line enter the following command:  
+    python manage.py runserver 'ec2-XXXIP.us-west-2.compute.amazonaws.com:8000'
 - navigate to http://ec2-XXXIP.us-west-2.compute.amazonaws.com:8000 in your browser
     
  => this will confirm that the app is running on EC2
