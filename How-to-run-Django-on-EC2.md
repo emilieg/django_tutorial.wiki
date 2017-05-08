@@ -7,9 +7,10 @@ EC2: Amazon Linux, Django & Python
 
 These are the steps to set up Django to run on an EC2 instance:
 - make sure your EC2 instance is up and running
-- edit Django settings.py file => ALLOWED_HOSTS=['ec2-XXXIP.compute.amazonaws.com', '127.0.0.1']
-=> the first part is the EC2 IP address, replace with yours if different
-     => DO NOT ENTER HTTP AS PART OF URL! 
+- edit Django settings.py file 
+  => ALLOWED_HOSTS=['ec2-XXXIP.compute.amazonaws.com', '127.0.0.1']
+  => the first part is the EC2 IP address, replace with yours if different
+  => DO NOT ENTER HTTP AS PART OF URL! 
 - push up the code 
 - pull down the code on your EC2 instance 
 
